@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.log
+test-output-*.log
+compatible-versions.txt
+.env
+.DS_Store
